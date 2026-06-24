@@ -1,5 +1,12 @@
 <script setup>
-import { ref, computed, watch, nextTick, onMounted, onBeforeUnmount } from "vue";
+import {
+  ref,
+  computed,
+  watch,
+  nextTick,
+  onMounted,
+  onBeforeUnmount,
+} from "vue";
 import registerTheme from "@utils/registerTheme";
 import fetchNui from "@utils/fetchNui";
 import { theme } from "@stores/theme";
@@ -281,7 +288,8 @@ const addProgress = (data) => {
   };
   // Opcional: torna o progress clicável como um botão.
   if (typeof Trigger === "string") item.trigger = Trigger;
-  if (typeof Param === "string" || typeof Param === "boolean") item.param = Param;
+  if (typeof Param === "string" || typeof Param === "boolean")
+    item.param = Param;
   if (typeof Server === "boolean") item.server = Server;
   if (Back !== undefined) item.back = Back === true;
   if (typeof Id === "string" || typeof Id === "number") item.id = Id;
@@ -424,7 +432,11 @@ onMounted(() => {
           />
           <div
             class="absolute -top-[34.5rem] -left-[30rem] w-[60rem] h-[60rem] opacity-40"
-            :class="theme.grayscale ? 'bg-shadow-circle-grayscale' : 'bg-shadow-circle'"
+            :class="
+              theme.grayscale
+                ? 'bg-shadow-circle-grayscale'
+                : 'bg-shadow-circle'
+            "
           ></div>
           <Scribble
             class="absolute -top-[29.5rem] -left-[25rem] w-[50rem] h-[50rem]"
@@ -432,7 +444,11 @@ onMounted(() => {
           />
           <div
             class="absolute -top-[17.5rem] -left-[15.5rem] w-[60rem] h-[60rem] opacity-20"
-            :class="theme.grayscale ? 'bg-shadow-circle-grayscale' : 'bg-shadow-circle'"
+            :class="
+              theme.grayscale
+                ? 'bg-shadow-circle-grayscale'
+                : 'bg-shadow-circle'
+            "
           ></div>
         </div>
       </div>
@@ -447,7 +463,11 @@ onMounted(() => {
           <button
             v-tooltip="'Voltar'"
             class="w-10 h-10 min-w-10 min-h-10 max-w-10 max-h-10 flex items-center justify-center text-sm font-semibold text-white/50 transition-colors rounded-md bg-from/50"
-            :class="theme.grayscale ? 'hover:bg-white hover:text-from' : 'hover:bg-main hover:text-mainText'"
+            :class="
+              theme.grayscale
+                ? 'hover:bg-white hover:text-from'
+                : 'hover:bg-main hover:text-mainText'
+            "
             @click="goBack()"
           >
             <Left class="w-5 h-5 min-w-5 min-h-5 max-w-5 max-h-5" />

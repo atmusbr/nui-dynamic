@@ -72,7 +72,8 @@ const range = computed(() => {
 const visible = computed(() => {
   const { start, end } = range.value;
   const out = [];
-  for (let i = start; i < end; i++) out.push({ item: props.items[i], index: i });
+  for (let i = start; i < end; i++)
+    out.push({ item: props.items[i], index: i });
   return out;
 });
 

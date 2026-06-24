@@ -64,7 +64,12 @@ const handleClick = () => {
     emit("openMenu", props.item.id);
   }
   if (hasTrigger.value) {
-    emit("clickTrigger", props.item.trigger, props.item.server, props.item.param);
+    emit(
+      "clickTrigger",
+      props.item.trigger,
+      props.item.server,
+      props.item.param,
+    );
   }
   if ("back" in props.item && props.item.back) {
     emit(
