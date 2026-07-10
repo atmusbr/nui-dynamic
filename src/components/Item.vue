@@ -2,7 +2,6 @@
 import { ref, computed, watch, onBeforeUnmount } from "vue";
 import { theme } from "@stores/theme";
 import Right from "@icons/Right";
-import Icon from "@components/Icon";
 import Progress from "@components/Progress";
 
 const props = defineProps({
@@ -113,7 +112,7 @@ const handleClick = () => {
             : 'bg-white/5 text-white/70'
         "
       >
-        <Icon :name="item.icon" class="size-5 min-w-5" />
+        <i :class="['text-xl size-5 min-w-5 atm', item.icon]" />
       </div>
       <div class="flex-1">
         <h1 class="font-semibold" v-html="item.title"></h1>

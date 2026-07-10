@@ -10,9 +10,9 @@
 import isBrowser from "@utils/isBrowser";
 
 if (import.meta.env.DEV && isBrowser()) {
-  const THEME_URL = "https://atmusbr.github.io/theme.json";
-  const BACKGROUND_URL = "https://atmusbr.github.io/background.jpg";
-  const FAVICON_URL = "https://atmusbr.github.io/favicon.png";
+  const THEME_URL = "https://cdn.atmus.dev.br/theme.json";
+  const BACKGROUND_URL = "https://cdn.atmus.dev.br/background.jpg";
+  const FAVICON_URL = "https://cdn.atmus.dev.br/favicon.png";
 
   // 1) Stub do resource name (usado por fetchNui/registerTheme).
   if (typeof window.GetParentResourceName !== "function") {
@@ -109,14 +109,14 @@ if (import.meta.env.DEV && isBrowser()) {
         Id: "garage",
         Title: "Garagem",
         Description: "Gerencie seus veículos",
-        Icon: "vehicle",
+        Icon: "atm atm-car-05",
       },
       {
         Type: "menu",
         Id: "shop",
         Title: "Loja de Itens",
         Description: "Compre itens por <yellow>raridade</yellow>",
-        Icon: "store",
+        Icon: "atm atm-store-01",
       },
       {
         Type: "button",
@@ -127,7 +127,7 @@ if (import.meta.env.DEV && isBrowser()) {
         Param: false,
         Server: false,
         Back: false,
-        Icon: "settings",
+        Icon: "atm atm-settings-05",
         Id: "settings_btn",
       },
     ]);
@@ -141,7 +141,7 @@ if (import.meta.env.DEV && isBrowser()) {
       Param: "adder",
       Server: false,
       Back: false,
-      Icon: "vehicle",
+      Icon: "atm atm-car-05",
     });
     send("AddItem", {
       ParentId: "garage",
@@ -151,7 +151,7 @@ if (import.meta.env.DEV && isBrowser()) {
       Param: false,
       Server: true,
       Back: true,
-      Icon: "vehicle",
+      Icon: "atm atm-car-05",
     });
     send("AddItem", {
       Type: "menu",
@@ -159,7 +159,7 @@ if (import.meta.env.DEV && isBrowser()) {
       Title: "Histórico",
       Description: "Últimos veículos usados",
       ParentId: "garage",
-      Icon: "history",
+      Icon: "atm atm-history",
     });
     send("AddItem", {
       ParentId: "garage-history",
@@ -169,7 +169,7 @@ if (import.meta.env.DEV && isBrowser()) {
       Param: "sultanrs",
       Server: false,
       Back: false,
-      Icon: "vehicle",
+      Icon: "atm atm-car-05",
     });
 
     // Submenus da Loja (ParentId: "shop").
@@ -198,7 +198,7 @@ if (import.meta.env.DEV && isBrowser()) {
       Id: "stress",
       Title: "Lista grande (500)",
       Description: "Teste de performance + busca",
-      Icon: "store",
+      Icon: "atm atm-store-01",
     });
     const veiculos = ["Sultan", "Adder", "Zentorno", "Comet", "Banshee"];
     const lote = [];
@@ -211,7 +211,7 @@ if (import.meta.env.DEV && isBrowser()) {
         Param: String(i),
         Server: false,
         Back: false,
-        Icon: "vehicle",
+        Icon: "atm atm-car-05",
       });
     }
     send("AddItems", lote); // 500 itens numa message só
@@ -221,7 +221,7 @@ if (import.meta.env.DEV && isBrowser()) {
       Type: "progress",
       Title: "Exemplo",
       Description: "Exemplo de progressbar.",
-      Icon: "vehicle",
+      Icon: "atm atm-car-05",
       Value: 100,
       Segments: 3,
     });
@@ -246,7 +246,7 @@ if (import.meta.env.DEV && isBrowser()) {
       Id: "hydration",
       Title: "Hidratação",
       Description: "Nível de Água da Planta. (clique p/ regar)",
-      Icon: "water",
+      Icon: "atm atm-droplet",
       Value: 67,
       Segments: 12,
       Color: "#38bdf8",
