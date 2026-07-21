@@ -112,7 +112,7 @@ const handleClick = () => {
             : 'bg-white/5 text-white/70'
         "
       >
-        <i :class="['text-xl size-5 min-w-5 atm', item.icon]" />
+        <i :class="['text-xl atm', item.icon]" />
       </div>
       <div class="flex-1">
         <h1 class="font-semibold" v-html="item.title"></h1>
